@@ -18,8 +18,23 @@
             text-align: center;
             margin-bottom: 30px;
         }
+        .logo-superior {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+        .logo-img {
+            width: 15eme;
+            height: 15em;
+            border-radius: 50%; /* Recorta en forma circular */
+            object-fit: cover;  /* Llena el círculo sin dejar bordes vacíos */
+            display: block;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+        }
         h1 {
             color: #b83b2b;
+            margin-top: 0;
             margin-bottom: 10px;
         }
         .paso {
@@ -50,12 +65,18 @@
 <body>
 
     <header>
+        <!-- LOGO REDONDO DE 5X5 CENTRADO ARRIBA DEL TÍTULO -->
+        <div class="logo-superior">
+            <img src="l2.png" alt="LASA DAL 2026" class="logo-img">
+        </div>
+
         <h1>LASAGNA ITALIANA CON UN TOQUE ECUATORIANO</h1>
         <p><strong>PORCIONES PARA :</strong> 3 A 4 PERSONAS | <strong>SIN HORNO</strong></p>
     </header>
 
     <main>
-<img src="LAS5.jpg" alt="MAMMA MIA!!!" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
+        <img src="LAS5.jpg" alt="MAMMA MIA!!!" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
+
         <!-- PASO 1 -->
         <section class="paso">
             <h2>Paso 1 · SOFRITO MANABA</h2>
@@ -103,8 +124,7 @@
         </section>
         <!-- IMAGEN PASO 5 -->
         <div class="contenedor-imagen">
-             <img src="LAS6.jpg" alt="BUON APPETITO!! ">
-
+            <img src="LAS6.jpg" alt="BUON APPETITO!! ">
         </div>
     </main>
 
