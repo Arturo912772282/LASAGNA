@@ -5,16 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Receta: Lasaña con Maduro y Maní Crocante</title>
     <style>
-        html {
-            scroll-behavior: smooth;
-        }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
             color: #333;
             max-width: 800px;
             margin: 0 auto;
-            padding: 76px 20px 30px 20px;
+            padding: 80px 20px 30px 20px;
             background-color: #fafafa;
         }
 
@@ -25,7 +22,6 @@
             left: 0;
             width: 100%;
             background-color: #18181b;
-            color: #ffffff;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -39,24 +35,15 @@
             color: #ffffff;
             text-decoration: none;
             font-weight: 600;
-            padding: 6px 16px;
+            padding: 6px 18px;
             border-radius: 6px;
-            transition: background-color 0.2s ease, color 0.2s ease;
+            transition: background-color 0.2s ease;
         }
         .navbar a:hover {
             background-color: #2563eb;
-            color: #ffffff;
         }
-        .navbar a.btn-contacto {
+        .navbar a.activo {
             background-color: #2563eb;
-        }
-        .navbar a.btn-contacto:hover {
-            background-color: #1d4ed8;
-        }
-
-        /* Compensar altura de la barra fija al saltar con anclas */
-        section[id], header[id] {
-            scroll-margin-top: 80px;
         }
 
         header {
@@ -72,8 +59,6 @@
         .logo-img {
             width: 15em;
             height: 15em;
-            max-width: 220px;
-            max-height: 220px;
             border-radius: 50%;
             object-fit: cover;
             display: block;
@@ -89,7 +74,7 @@
             border-radius: 10px;
             padding: 20px;
             margin-bottom: 25px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
         .paso h2 {
             color: #d96b27;
@@ -106,7 +91,7 @@
             max-width: 100%;
             height: auto;
             border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
         }
         .historia {
             background: #fff9f5;
@@ -115,53 +100,17 @@
         .historia h2 {
             color: #b83b2b;
         }
-
-        /* SECCIÓN DE CONTACTOS */
-        .contacto-box {
-            background: #18181b;
-            color: #f4f4f5;
-            border-radius: 12px;
-            padding: 24px;
-            margin-top: 30px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-        }
-        .contacto-box h2 {
-            color: #60a5fa;
-            margin-top: 0;
-        }
-        .contacto-box p {
-            margin: 6px 0;
-        }
-        .contacto-botones {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-            margin-top: 16px;
-        }
-        .contacto-botones a {
-            text-decoration: none;
-            color: #fff;
-            padding: 8px 14px;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 0.95rem;
-        }
-        .wa-ec { background-color: #16a34a; }
-        .wa-co { background-color: #15803d; }
-        .li-btn { background-color: #2563eb; }
     </style>
 </head>
 <body>
 
     <!-- BARRA DE NAVEGACIÓN FIJA -->
-    <nav class="navbar" aria-label="Navegación principal">
-        <a href="#inicio">Inicio</a>
-        <a href="#contactos" class="btn-contacto">Contactos</a>
+    <nav class="navbar">
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="index2.html">Contactos</a>
     </nav>
 
-    <header id="inicio">
+    <header>
         <div class="logo-superior">
             <img src="l2.png" alt="LASA DAL 2026" class="logo-img">
         </div>
@@ -225,22 +174,6 @@
             <p>Durante la <strong>Edad Media</strong>, en la región italiana de Emilia-Romaña (Especialmente en Bolonia), el plato evolucionó hacia la forma en que lo conocemos hoy. Una de las primeras recetas escritas aparece en el <em>Liber de Coquina</em> (siglo XIV), donde se describían láminas de masa hervida alternadas con queso rallado y especias.</p>
             <p>Finalmente, con la llegada del <strong>tomate desde América</strong> a Europa en el siglo XVI y su posterior incorporación a la cocina italiana en los siglos XVIII y XIX, nació la clásica lasaña a la boloñesa con salsa de carne, tomate y bechamel, dando pie a la tradición de fusionarla con ingredientes locales como en esta deliciosa versión con toque manaba.</p>
             <img src="HL1.jpg" alt="CAPICHE!!!" style="display: block; max-width: 100%; height: auto; margin: 20px auto 0 auto;">
-        </section>
-
-        <!-- CONTACTOS -->
-        <section id="contactos" class="contacto-box">
-            <h2>Contactos</h2>
-            <p><strong>Tu Nombre Completo</strong></p>
-            <p>Tu Profesión o Cargo</p>
-            <p>Tel. Ecuador: +593 99 349 6584</p>
-            <p>Tel. Colombia: +57 316 8222256</p>
-            <p>Email: lasa202609@gmail.com</p>
-            <p>Ubicación: TOSAGUA ECUADOR</p>
-            <div class="contacto-botones">
-                <a href="https://wa.me/593993496584" target="_blank" rel="noopener noreferrer" class="wa-ec">WhatsApp EC</a>
-                <a href="https://wa.me/573168222256" target="_blank" rel="noopener noreferrer" class="wa-co">WhatsApp CO</a>
-                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="li-btn">LinkedIn</a>
-            </div>
         </section>
     </main>
 
