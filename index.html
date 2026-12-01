@@ -25,7 +25,7 @@
             margin-bottom: 14px;
         }
         .logo-img {
-            width: 15eme;
+            width: 15em;
             height: 15em;
             border-radius: 50%; /* Recorta en forma circular */
             object-fit: cover;  /* Llena el círculo sin dejar bordes vacíos */
@@ -52,6 +52,7 @@
         }
         .contenedor-imagen {
             margin-top: 15px;
+            margin-bottom: 25px;
             text-align: center;
         }
         .contenedor-imagen img {
@@ -59,6 +60,13 @@
             height: auto;
             border-radius: 8px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+        }
+        .historia {
+            background: #fff9f5;
+            border-left: 5px solid #b83b2b;
+        }
+        .historia h2 {
+            color: #b83b2b;
         }
     </style>
 </head>
@@ -75,7 +83,7 @@
     </header>
 
     <main>
-        <img src="LAS5.jpg" alt="MAMMA MIA!!!" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
+        <img src="LAS5.jpg" alt="MAMMA MIA!!!" style="display: block; margin: 0 auto 25px auto; max-width: 100%; height: auto;">
 
         <!-- PASO 1 -->
         <section class="paso">
@@ -119,13 +127,21 @@
 
         <!-- PASO 5 -->
         <section class="paso">
-            <h2>Paso 5 ·  GRATINADO SIN HORNO</h2>
+            <h2>Paso 5 · GRATINADO SIN HORNO</h2>
             <p>Tapa con papel aluminio y poner el recipiente en una sarten con medio vaso de agua y dejar entre 18–20 minutos. Retira el papel, espolvorea el resto del maní quebradizo por encima del queso mozzarella (para que quede bien crocante y no se humedezca) y hacer el mismo procedimiento 8–10 minutos más hasta dorar y gratinar. Deja reposar 10 minutos antes de porcionar en 3 o 4 raciones.</p>
         </section>
         <!-- IMAGEN PASO 5 -->
         <div class="contenedor-imagen">
             <img src="LAS6.jpg" alt="BUON APPETITO!! ">
         </div>
+
+        <!-- HISTORIA DE LA LASAÑA -->
+        <section class="paso historia">
+            <h2>Historia · ¿CÓMO SE INVENTÓ LA LASAÑA?</h2>
+            <p>Aunque hoy la lasaña es uno de los platos más emblemáticos de la gastronomía italiana, sus raíces se remontan a la <strong>Antigua Grecia y Roma</strong>. Su nombre proviene del griego <em>"lasanon"</em> (recipiente o olla para cocinar), palabra que los romanos adaptaron como <em>"lasanum"</em> para referirse al molde en el que se preparaban capas de masa fina intercaladas con rellenos.</p>
+            <p>Durante la <strong>Edad Media</strong>, en la región italiana de Emilia-Romaña (especialmente en Bolonia), el plato evolucionó hacia la forma en que lo conocemos hoy. Una de las primeras recetas escritas aparece en el <em>Liber de Coquina</em> (siglo XIV), donde se describían láminas de masa hervida alternadas con queso rallado y especias.</p>
+            <p>Finalmente, con la llegada del <strong>tomate desde América</strong> a Europa en el siglo XVI y su posterior incorporación a la cocina italiana en los siglos XVIII y XIX, nació la clásica lasaña a la boloñesa con salsa de carne, tomate y bechamel, dando pie a la tradición de fusionarla con ingredientes locales como en esta deliciosa versión con toque manaba.</p>
+        </section>
     </main>
 
 </body>
