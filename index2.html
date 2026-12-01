@@ -3,137 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto</title>
+    <title>Contactos - Lasaña con Maduro y Maní Crocante</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f6;
+            line-height: 1.6;
+            color: #f4f4f5;
+            background-color: #09090b;
             margin: 0;
+            padding: 90px 20px 40px 20px;
             display: flex;
             flex-direction: column;
+            align-items: center;
             min-height: 100vh;
+            box-sizing: border-box;
         }
-        /* Barra de navegación */
-        nav {
-            background-color: #ffffff;
-            padding: 15px 0;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-            text-align: center;
-        }
-        nav a {
-            text-decoration: none;
-            color: #333333;
-            font-weight: 600;
-            margin: 0 15px;
-            padding: 8px 16px;
-            border-radius: 6px;
-            transition: background-color 0.3s, color 0.3s;
-        }
-        nav a:hover {
-            background-color: #e6f0fa;
-            color: #0066cc;
-        }
-        nav a.active {
-            background-color: #0066cc;
-            color: #ffffff;
-        }
-        /* Contenedor principal */
-        .main-content {
-            flex: 1;
+
+        /* BARRA SUPERIOR SIEMPRE VISIBLE */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #18181b;
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 20px;
+            gap: 16px;
+            padding: 12px 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            box-sizing: border-box;
         }
-        .contact-card {
-            background-color: #ffffff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            max-width: 380px;
+        .navbar a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 6px 18px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+        .navbar a:hover {
+            background-color: #2563eb;
+        }
+        .navbar a.activo {
+            background-color: #2563eb;
+        }
+
+        /* TARJETA DE CONTACTO */
+        .contacto-card {
+            background-color: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 16px;
+            padding: 36px 28px;
+            max-width: 500px;
             width: 100%;
             text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
         }
-        .contact-card h1 {
-            margin: 0 0 5px;
-            font-size: 24px;
-            color: #333333;
+        .logo-contacto {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 16px;
+            border: 2px solid #2563eb;
         }
-        .contact-card p.title {
-            margin: 0 0 20px;
-            font-size: 14px;
-            color: #777777;
+        h1 {
+            color: #60a5fa;
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
         }
-        .contact-info {
+        .subtitulo {
+            color: #a1a1aa;
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+        }
+        .datos {
             text-align: left;
-            margin-bottom: 20px;
+            background-color: #09090b;
+            padding: 18px 20px;
+            border-radius: 10px;
+            margin-bottom: 24px;
+            border: 1px solid #27272a;
         }
-        .contact-info div {
-            margin-bottom: 12px;
-            font-size: 15px;
-            color: #444444;
+        .datos p {
+            margin: 8px 0;
+            font-size: 0.98rem;
         }
-        .contact-info a {
-            color: #0066cc;
-            text-decoration: none;
+        .datos strong {
+            color: #93c5fd;
         }
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
-        .social-links {
+        .botones {
             display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
+            flex-direction: column;
+            gap: 12px;
         }
-        .social-links a {
-            background-color: #0066cc;
-            color: white;
-            padding: 8px 14px;
-            border-radius: 6px;
+        .botones a {
+            display: block;
             text-decoration: none;
-            font-size: 14px;
-            transition: background-color 0.3s;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 12px 16px;
+            border-radius: 8px;
+            transition: opacity 0.2s ease;
         }
-        .social-links a.whatsapp {
-            background-color: #25D366;
+        .botones a:hover {
+            opacity: 0.9;
         }
-        .social-links a.whatsapp:hover {
-            background-color: #1ebe57;
-        }
-        .social-links a:hover {
-            background-color: #004c99;
-        }
+        .btn-ec { background-color: #16a34a; }
+        .btn-co { background-color: #15803d; }
+        .btn-li { background-color: #2563eb; }
     </style>
 </head>
 <body>
 
-    <!-- Menú de navegación -->
-    <nav>
+    <!-- BARRA DE NAVEGACIÓN FIJA -->
+    <nav class="navbar">
         <a href="index.html">Inicio</a>
-        <a href="index2.html" class="active">Contactos</a>
+        <a href="index2.html" class="activo">Contactos</a>
     </nav>
 
-    <div class="main-content">
-        <div class="contact-card">
-            <!-- Reemplaza con tu nombre y profesión -->
-            <h1>Tu Nombre Completo</h1>
-            <p class="title">Tu Profesión o Cargo</p>
+    <main class="contacto-card">
+        <img src="l2.png" alt="LASA DAL 2026" class="logo-contacto">
+        <h1>Contactos</h1>
+        <p class="subtitulo">Lasagna Italiana con un Toque Ecuatoriano</p>
 
-            <div class="contact-info">
-                <div><strong>Tel. Ecuador:</strong> <a href="tel:+593993494334">+593 99 349 4334</a></div>
-                <div><strong>Tel. Colombia:</strong> <a href="tel:+573166222256">+57 316 6222256</a></div>
-                <div><strong>Email:</strong> <a href="mailto:lasa2026@gmail.com">lasa2026@gmail.com</a></div>
-                <div><strong>Ubicación:</strong> TOSAGUA ECUADOR</div>
-            </div>
-
-            <div class="social-links">
-                <a href="https://wa.me/593993494334" class="whatsapp" target="_blank">WhatsApp EC</a>
-                <a href="https://wa.me/573166222256" class="whatsapp" target="_blank">WhatsApp CO</a>
-                <a href="#" target="_blank">LinkedIn</a>
-            </div>
+        <div class="datos">
+            <p><strong>Nombre:</strong> Tu Nombre Completo</p>
+            <p><strong>Cargo / Profesión:</strong> Tu Profesión o Cargo</p>
+            <p><strong>Tel. Ecuador:</strong> +593 99 349 6584</p>
+            <p><strong>Tel. Colombia:</strong> +57 316 8222256</p>
+            <p><strong>Email:</strong> lasa202609@gmail.com</p>
+            <p><strong>Ubicación:</strong> TOSAGUA ECUADOR</p>
         </div>
-    </div>
+
+        <div class="botones">
+            <a href="https://wa.me/593993496584" target="_blank" rel="noopener noreferrer" class="btn-ec">WhatsApp Ecuador (+593)</a>
+            <a href="https://wa.me/573168222256" target="_blank" rel="noopener noreferrer" class="btn-co">WhatsApp Colombia (+57)</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-li">LinkedIn</a>
+        </div>
+    </main>
 
 </body>
 </html>
